@@ -1,0 +1,46 @@
+transaction_id,order_date,product_id,product_name,category,quantity,unit_price,city,payment_method
+ T1001 ,2026-01-03,P001, Wireless Mouse ,Electronics,2,799.00,Bengaluru,UPI
+T1002,03/01/2026,P002,USB-C Cable,electronics,3,199, Mumbai ,upi
+T1003,2026-01-04,P003,Notebook,Stationery,5,49.50,Pune,Cash
+T1004,2026/01/04,P004,Desk Lamp,Home & Kitchen,1,"1,299.00",Delhi,Credit Card
+T1005,2026-01-05,P005,Water Bottle,Home & kitchen,2,349,Bengaluru,UPI
+T1006,2026-01-05,P006,Running Shoes,Fashion,1,2499,Hyderabad,Card
+T1007,2026-01-06,P007,Cotton T-Shirt,fashion ,2,599.00,Chennai,Credit card
+T1008,2026-01-06,P008,Bluetooth Speaker,Electronics,1,"1,899",Kolkata,UPI
+T1009,2026-01-07,P009,Pen Pack,Stationery,4,89,Pune,Cash
+T1010,2026-01-07,P010,Coffee Mug,Home & Kitchen,2,249.00,Mumbai,upi
+T1011,2026-01-08,P011,Phone Stand,Electronics,1,299,Bengaluru,UPI
+T1012,2026-01-08,P012,Backpack,Fashion,1,"1,499.00",Delhi,Credit Card
+T1013,2026-01-09,P013,Sticky Notes,Stationery,6,35,Chennai,Cash
+T1014,2026-01-09,P014,LED Bulb,Home & Kitchen,4,129,Hyderabad,UPI
+T1015,2026-01-10,P015,Power Bank,Electronics,1,"1,599",Mumbai,Card
+T1016,2026-01-10,P016,Jeans,Fashion,1,"1,899",Pune,Credit Card
+T1017,2026-01-11,P017,File Folder,Stationery,3,59.00,Delhi,Cash
+T1018,2026-01-11,P018,Pillow Cover,Home & Kitchen,2,299,Bengaluru,UPI
+T1019,2026-01-12,P019,Earphones,Electronics,2,899,Kolkata,upi
+T1020,2026-01-12,P020,Socks,Fashion,3,149,Chennai,Cash
+T1021,2026-01-13,P021,Marker Set,Stationery,2,129,Hyderabad,UPI
+T1022,2026-01-13,P022,Wall Clock,Home & Kitchen,1,799,Mumbai,Credit Card
+T1023,2026-01-14,P023,Laptop Sleeve,Fashion,1,899,Bengaluru,Card
+T1024,2026-01-14,P024,HDMI Cable,Electronics,2,299,Pune,UPI
+T1025,2026-01-15,P025,Desk Organizer,Stationery,1,499,Delhi,Cash
+T1026,2026-01-15,P026,Cookware Set,Home & Kitchen,1,"2,499",Hyderabad,Credit Card
+T1027,2026-01-16,P027,Cap,Fashion,2,299,Chennai,UPI
+T1028,2026-01-16,P028,Wireless Mouse,Electronics,1,799,Bengaluru,UPI
+T1029,2026-01-17,P029,Planner,Stationery,2,199,Pune,Cash
+T1030,2026-01-17,P030,Table Mat,Home & Kitchen,4,99,Mumbai,UPI
+T1031,2026-01-18,P031,Webcam,Electronics,1,"2,299",Delhi,Credit Card
+T1032,2026-01-18,P032,Hoodie,Fashion,1,"1,299",Kolkata,Card
+T1033,2026-01-19,P033,Scissors,Stationery,2,79,Chennai,Cash
+T1034,2026-01-19,P034,Storage Box,Home & Kitchen,2,399,Hyderabad,UPI
+T1035,2026-01-20,P035,Keyboard,Electronics,1,"1,499",Bengaluru,Credit Card
+T1003,2026-01-04,P003,Notebook,Stationery,5,49.50,Pune,Cash
+T1036,2026-01-21,P036,Water Bottle,Home & kitchen,,349, Mumbai ,UPI
+T1037,not-a-date,P037,Travel Adapter,Electronics,1,599,Delhi,UPI
+T1038,2026-01-22,P038,Yoga Mat,Sports,-2,899,Pune,Cash
+T1039,2026-01-23,P039,Air Fryer,Home & Kitchen,1,free,Mumbai,Credit Card
+T1040,2026-01-24,P040, ,Electronics,1,499,Bengaluru,UPI
+T1041,2026-01-25,P041,Yoga Mat,Sports,1,899,,UPI
+T1042,2026-01-26,P042,Travel Adapter,Electronics,1,599,Delhi,
+T1043,2026-13-40,P043,Desk Fan,Home & Kitchen,1,"1,099",Pune,UPI
+T1044,2026-01-27,P044,Gaming Mouse,Electronics,0,"1,299",Mumbai,Card
